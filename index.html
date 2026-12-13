@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunal Prajapati | UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <nav class="pill-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link is-active" data-section="about">About</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#services" class="nav-link" data-section="services">Services</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="cta-pill cta-pill--sm">
+          <span>Start a Project</span>
+          <span class="cta-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Fixed Scroll-Driven Portrait Canvas -->
+  <div class="hero-backdrop" aria-hidden="true">
+    <canvas id="frame-canvas"></canvas>
+    <div class="hero-vignette"></div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-stage" id="top" aria-label="Hero section with scroll-driven portrait animation">
+    <div class="hero-sticky">
+      <div class="hero-content">
+        <div class="hero-title-group">
+          <p class="hero-eyebrow">Hi, I am</p>
+          <h1 class="hero-display-name">
+            <span>Kunal</span>
+            <span>Prajapati</span>
+          </h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-intro">
+            <p class="eyebrow-tag">
+              <span class="dot" aria-hidden="true"></span>
+              Trusted by 200+ clients
+            </p>
+            <h2 class="hero-tagline">
+              Experiences that turn<br />visitors into users
+            </h2>
+            <div class="action-row">
+              <a href="#contact" class="cta-pill">
+                <span>Start a Project</span>
+                <span class="cta-icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+              <a href="#projects" class="ghost-link">
+                <span>View My Work</span>
+                <svg class="chevron-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="satisfaction-card" aria-label="Availability highlights">
+            <div class="satisfaction-badges">
+              <span class="mini-pill">Free Consultation</span>
+              <span class="mini-pill">24h Response</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Dark Surface Sections -->
+  <main class="page-surface">
+    <!-- Infinite Highlights Marquee -->
+    <div class="marquee-strip" aria-label="Core strengths">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>FRESH PERSPECTIVE</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+          <span>HUMAN-CENTERED UI/UX</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+          <span>100% DEDICATION</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+          <span>FRESH PERSPECTIVE</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+          <span>HUMAN-CENTERED UI/UX</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+          <span>100% DEDICATION</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>FRESH PERSPECTIVE</span>
+          <span class="sparkle">✦</span>
+          <span>HUMAN-CENTERED UI/UX</span>
+          <span class="sparkle">✦</span>
+          <span>100% DEDICATION</span>
+          <span class="sparkle">✦</span>
+          <span>FRESH PERSPECTIVE</span>
+          <span class="sparkle">✦</span>
+          <span>HUMAN-CENTERED UI/UX</span>
+          <span class="sparkle">✦</span>
+          <span>100% DEDICATION</span>
+          <span class="sparkle">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Me Section -->
+    <section class="container section-block about-section" id="about">
+      <div class="about-grid">
+        <div class="about-label-col">
+          <p class="eyebrow-tag">
+            <span class="dot" aria-hidden="true"></span>
+            About Me
+          </p>
+        </div>
+        <div class="about-body-col">
+          <p class="about-statement">
+            Hey there, I'm Kunal Prajapati — a UI/UX designer focused on intuitive, human-centered digital products. I bridge the gap between visual clarity and usability. I don't just craft screens that look good; I design user flows and design systems built to solve real problems and delight users.
+          </p>
+          <div class="action-row">
+            <a href="#contact" class="cta-pill">
+              <span>Start a Project</span>
+              <span class="cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+            <a href="#projects" class="ghost-link">
+              <span>View My Work</span>
+              <svg class="chevron-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Logos Strip -->
+    <section class="container logos-section" aria-label="Selected clients">
+      <div class="logos-row">
+        <div class="logo-item logo-blistex">Blistex</div>
+        <div class="logo-item logo-dixie">
+          <span class="logo-badge">D</span>
+          <span>DIXIE<br /><small>DOWNS</small></span>
+        </div>
+        <div class="logo-item logo-rogue">rogue<span>.</span></div>
+        <div class="logo-item logo-perfect">Perfect<small>PARTNERS</small></div>
+        <div class="logo-item logo-cdpet">
+          <span class="paw">🐾</span>
+          <span>CD.PET</span>
+        </div>
+        <div class="logo-item logo-trava">Trava</div>
+      </div>
+    </section>
+
+    <!-- Featured Project & UX Case Study -->
+    <section class="container section-block projects-section" id="projects">
+      <div class="projects-header">
+        <p class="eyebrow-tag">
+          <span class="dot" aria-hidden="true"></span>
+          Featured Project &amp; UX Case Study
+        </p>
+        <h2 class="section-heading">PantryKart — Grocery Shopping App</h2>
+      </div>
+
+      <!-- Lead Project Showcase Card -->
+      <article class="featured-project-card">
+        <div class="screens-showcase" id="screens-showcase">
+          <div class="showcase-toolbar">
+            <div class="screen-pills" role="tablist" aria-label="PantryKart app screens">
+              <button type="button" class="screen-pill-btn is-active" role="tab" aria-selected="true" data-screen="home">Home</button>
+              <button type="button" class="screen-pill-btn" role="tab" aria-selected="false" data-screen="health">Health</button>
+              <button type="button" class="screen-pill-btn" role="tab" aria-selected="false" data-screen="tracking">Tracking</button>
+              <button type="button" class="screen-pill-btn" role="tab" aria-selected="false" data-screen="account">Account</button>
+              <button type="button" class="screen-pill-btn" role="tab" aria-selected="false" data-screen="splash">Splash</button>
+            </div>
+            <button type="button" class="media-zoom-badge" id="open-ui-lightbox" aria-label="Open enlarged screen preview">
+              <span>Inspect Screen</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="iphone-frame">
+              <div class="iphone-island" aria-hidden="true"></div>
+              <div class="iphone-viewport" id="iphone-viewport">
+                <canvas id="active-screen-canvas" aria-label="Selected PantryKart mobile UI screen"></canvas>
+              </div>
+            </div>
+
+            <div class="screens-thumb-strip" aria-label="Screen previews">
+              <button type="button" class="screen-thumb is-active" data-screen="home" aria-label="Show Home screen">
+                <canvas class="thumb-canvas" data-pdf="./public/projects/screens/home.pdf"></canvas>
+                <span>Home</span>
+              </button>
+              <button type="button" class="screen-thumb" data-screen="health" aria-label="Show Health screen">
+                <canvas class="thumb-canvas" data-pdf="./public/projects/screens/health.pdf"></canvas>
+                <span>Health</span>
+              </button>
+              <button type="button" class="screen-thumb" data-screen="tracking" aria-label="Show Live Tracking screen">
+                <canvas class="thumb-canvas" data-pdf="./public/projects/screens/tracking.pdf"></canvas>
+                <span>Tracking</span>
+              </button>
+              <button type="button" class="screen-thumb" data-screen="account" aria-label="Show Account screen">
+                <canvas class="thumb-canvas" data-pdf="./public/projects/screens/account.pdf"></canvas>
+                <span>Account</span>
+              </button>
+              <button type="button" class="screen-thumb" data-screen="splash" aria-label="Show Splash screen">
+                <canvas class="thumb-canvas" data-pdf="./public/projects/screens/splash.pdf"></canvas>
+                <span>Splash</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-project-body">
+          <div class="project-pills-row">
+            <span class="tag-pill tag-pill--warm">UX Case Study</span>
+            <span class="tag-pill">6 Weeks (12 Jun – 30 Aug)</span>
+            <span class="tag-pill">Figma</span>
+          </div>
+
+          <h3>Transparent, Hassle-Free Quick Commerce</h3>
+          <p class="featured-desc">
+            PantryKart is an end-to-end mobile grocery shopping application crafted to eliminate checkout stock surprises, expose product expiry dates upfront, and give shoppers clear order control before dispatch.
+          </p>
+
+          <div class="meta-detail-block">
+            <span class="meta-label">My Responsibilities</span>
+            <div class="project-pills-row">
+              <span class="mini-pill">User Research</span>
+              <span class="mini-pill">User Flow</span>
+              <span class="mini-pill">Wireframing</span>
+              <span class="mini-pill">UI Design</span>
+              <span class="mini-pill">Prototyping</span>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <a href="#case-study-panel" class="cta-pill" id="jump-case-study">
+              <span>Explore Case Study</span>
+              <span class="cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+            <button type="button" class="ghost-link ghost-btn" id="open-ui-lightbox-btn">
+              <span>Inspect High-Res Screens</span>
+              <svg class="chevron-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Interactive UX Case Study Explorer -->
+      <div class="case-study-shell" id="case-study-panel">
+        <div class="case-study-topbar">
+          <div>
+            <p class="eyebrow-tag">
+              <span class="dot" aria-hidden="true"></span>
+              PantryKart UX Case Study
+            </p>
+            <h3 class="case-study-title">Research, Personas, Architecture &amp; Solutions</h3>
+          </div>
+
+          <div class="case-tabs" role="tablist" aria-label="Case study sections">
+            <button type="button" class="case-tab is-active" role="tab" aria-selected="true" data-tab="overview">Overview &amp; Process</button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" data-tab="research">Research &amp; Benchmark</button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" data-tab="personas">Personas &amp; Empathy</button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" data-tab="flow">Architecture &amp; Flow</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Overview, Problem, Goals, Pain Points & Process -->
+        <div class="case-panel is-active" role="tabpanel" data-panel="overview">
+          <div class="case-two-col">
+            <div class="surface-card">
+              <span class="card-index">Problem Statement</span>
+              <h4>Friction in Everyday Grocery Apps</h4>
+              <p>
+                Grocery shopping apps often frustrate users with limited post-order control, unclear real-time product availability, and no easy way to verify expiry dates before adding packaged or dairy items to the cart.
+              </p>
+            </div>
+            <div class="surface-card">
+              <span class="card-index">Project Goals</span>
+              <h4>Speed Meets Clarity &amp; Control</h4>
+              <p>
+                Create an intuitive, transparent mobile shopping flow for both first-time and frequent buyers—surfacing accurate stock status, clear shelf-life info, and pre-dispatch order editing.
+              </p>
+            </div>
+          </div>
+
+          <div class="pain-points-grid">
+            <article class="surface-card">
+              <span class="card-index">Pain Point 01</span>
+              <h4>Cart Stock Surprises</h4>
+              <p>Items shown as in stock on browse screens turn out of stock at checkout, wasting time and forcing users back to search alternatives.</p>
+            </article>
+            <article class="surface-card">
+              <span class="card-index">Pain Point 02</span>
+              <h4>Missing Expiry Dates</h4>
+              <p>Price and quantity appear, but shelf-life details are hidden—hurting trust when ordering packaged food, dairy, or personal care.</p>
+            </article>
+            <article class="surface-card">
+              <span class="card-index">Pain Point 03</span>
+              <h4>No Post-Order Editing</h4>
+              <p>Shoppers who accidentally add an extra item or wrong quantity cannot modify or remove single items before dispatch.</p>
+            </article>
+          </div>
+
+          <div class="process-strip" aria-label="5-stage design process">
+            <div class="process-step">
+              <span class="step-num">01</span>
+              <h5>Understand</h5>
+              <p>User research, interviews, competitive analysis &amp; pain point mapping</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">02</span>
+              <h5>Define</h5>
+              <p>User personas, problem statement, empathy &amp; journey maps</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">03</span>
+              <h5>Ideate</h5>
+              <p>End-to-end user flow, information architecture &amp; feature solutions</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">04</span>
+              <h5>Design</h5>
+              <p>Wireframes, iPhone 16 UI system &amp; interactive Figma prototype</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">05</span>
+              <h5>Test</h5>
+              <p>Usability feedback, iteration &amp; UX refinements</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Research, Target Audience, Competitive Analysis & Unique Features -->
+        <div class="case-panel" role="tabpanel" data-panel="research" hidden>
+          <div class="case-two-col">
+            <div class="surface-card">
+              <span class="card-index">Target Audience</span>
+              <h4>Ages 18–45 • Everyday Online Shoppers</h4>
+              <p>
+                Built for busy working professionals, university students, young adults, and families who rely on fast doorstep delivery and need reliable stock, shelf-life, and order control.
+              </p>
+            </div>
+            <div class="surface-card">
+              <span class="card-index">Research Insights</span>
+              <h4>Speed + Transparency Drive Trust</h4>
+              <p>
+                Interviews revealed shoppers value rapid discovery and checkout, yet repeatedly abandon or feel anxious when expiry details, true stock counts, and item-level edits are missing.
+              </p>
+            </div>
+          </div>
+
+          <div class="surface-card comparison-card">
+            <span class="card-index">Competitive Analysis</span>
+            <h4>Benchmarking Quick-Commerce Apps</h4>
+            <div class="table-wrap">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th>Feature</th>
+                    <th>PantryKart</th>
+                    <th>Zepto</th>
+                    <th>Blinkit</th>
+                    <th>Swiggy Instamart</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Easy product search</td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                  </tr>
+                  <tr>
+                    <td>Expiry information</td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-no">✕</span></td>
+                    <td><span class="status-no">✕</span></td>
+                    <td><span class="status-no">✕</span></td>
+                  </tr>
+                  <tr>
+                    <td>Order tracking</td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                  </tr>
+                  <tr>
+                    <td>Product categories</td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                    <td><span class="status-yes">✓</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="features-four-grid">
+            <div class="surface-card">
+              <span class="card-index">01</span>
+              <h4>Better Order Control</h4>
+              <p>Review and modify eligible order items cleanly before dispatch.</p>
+            </div>
+            <div class="surface-card">
+              <span class="card-index">02</span>
+              <h4>Clear Availability</h4>
+              <p>Verify live item stock before adding products to the cart.</p>
+            </div>
+            <div class="surface-card">
+              <span class="card-index">03</span>
+              <h4>Expiry Visibility</h4>
+              <p>Inspect product shelf-life and expiry dates prior to checkout.</p>
+            </div>
+            <div class="surface-card">
+              <span class="card-index">04</span>
+              <h4>Easy Cart Control</h4>
+              <p>Adjust quantities, apply coupons, or remove items in one tap.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: User Personas & Empathy Maps -->
+        <div class="case-panel" role="tabpanel" data-panel="personas" hidden>
+          <div class="personas-grid">
+            <article class="surface-card persona-card">
+              <div class="persona-head">
+                <span class="persona-badge">Persona 01</span>
+                <h4>Aman Yadav</h4>
+                <p class="persona-meta">Age 24 • Delhi University • Working Professional</p>
+              </div>
+              <p class="persona-need">
+                <strong>User Need:</strong> Know whether an item is truly in stock before adding it to cart to avoid wasted time.
+              </p>
+              <div class="empathy-mini">
+                <div><span>Says</span><p>“I want grocery shopping to be quick and reliable.”</p></div>
+                <div><span>Thinks</span><p>“Will this item still be available at checkout?”</p></div>
+                <div><span>Feels</span><p>Frustrated by cart stockouts; relieved when stock is clear.</p></div>
+              </div>
+              <p class="journey-line">
+                <strong>Journey:</strong> Search → Add to Cart → Review Order → Place Order → Manage Before Dispatch
+              </p>
+            </article>
+
+            <article class="surface-card persona-card">
+              <div class="persona-head">
+                <span class="persona-badge">Persona 02</span>
+                <h4>Aditya Singh</h4>
+                <p class="persona-meta">Age 24 • Ram Lal Anand College, DU • Bulk Shopper</p>
+              </div>
+              <p class="persona-need">
+                <strong>User Need:</strong> Check product expiry dates before buying packaged food, dairy, or personal-care items in bulk.
+              </p>
+              <div class="empathy-mini">
+                <div><span>Says</span><p>“I need to know the expiry date before I buy.”</p></div>
+                <div><span>Thinks</span><p>“How long will this product remain usable?”</p></div>
+                <div><span>Feels</span><p>Worried without dates; confident when expiry info is visible.</p></div>
+              </div>
+              <p class="journey-line">
+                <strong>Journey:</strong> Search → Browse → Check Details &amp; Expiry → Add to Cart → Place Order
+              </p>
+            </article>
+
+            <article class="surface-card persona-card">
+              <div class="persona-head">
+                <span class="persona-badge">Persona 03</span>
+                <h4>Sandeep Kaiswal</h4>
+                <p class="persona-meta">Age 25 • SOL Delhi University • Regular Buyer</p>
+              </div>
+              <p class="persona-need">
+                <strong>User Need:</strong> Easily review, edit, and remove accidentally added items after placing an order before dispatch.
+              </p>
+              <div class="empathy-mini">
+                <div><span>Says</span><p>“There should be a quick option to edit my order.”</p></div>
+                <div><span>Thinks</span><p>“Can I remove an accidental item before dispatch?”</p></div>
+                <div><span>Feels</span><p>Frustrated when locked out; satisfied with pre-dispatch control.</p></div>
+              </div>
+              <p class="journey-line">
+                <strong>Journey:</strong> Search → Browse → Add to Cart → Review → Edit Item Before Dispatch
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 4: Information Architecture & User Flow -->
+        <div class="case-panel" role="tabpanel" data-panel="flow" hidden>
+          <div class="surface-card ia-flow-card">
+            <span class="card-index">Information Architecture &amp; User Flow</span>
+            <h4>End-to-End Shopping &amp; Order Tracking Journey</h4>
+            <div class="ia-flow-stages">
+              <div class="ia-stage">
+                <span class="ia-step">01 • Entry &amp; Auth</span>
+                <p>App Launch → Onboarding → Sign In / Sign Up (Phone / Email) → OTP Verification → Forgot &amp; Reset Password</p>
+              </div>
+              <div class="ia-stage">
+                <span class="ia-step">02 • Discovery</span>
+                <p>Home Screen → Smart Search &amp; Categories (Standard, Recipes, Health → Fruits, Vegetables, Dairy, Snacks)</p>
+              </div>
+              <div class="ia-stage">
+                <span class="ia-step">03 • Evaluation &amp; Cart</span>
+                <p>Item Detail (Live Stock + Expiry Info) → Add to Cart → Cart Review → Apply Coupon &amp; Address Select</p>
+              </div>
+              <div class="ia-stage">
+                <span class="ia-step">04 • Checkout &amp; Tracking</span>
+                <p>Payment Gateway (UPI / Net Banking / COD) → Order Confirmed → Pre-Dispatch Item Edit → Live Map Tracking</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Attention to Details Statement & Services -->
+    <section class="container section-block services-section" id="services">
+      <div class="statement-header">
+        <p class="eyebrow-tag">
+          <span class="dot" aria-hidden="true"></span>
+          Services &amp; Craft
+        </p>
+        <h2 class="statement-display">
+          I strive to pay attention<br />to the smallest details
+        </h2>
+      </div>
+
+      <div class="services-grid">
+        <article class="surface-card">
+          <span class="card-index">01</span>
+          <h3>User Research &amp; UX Strategy</h3>
+          <p>User flows, wireframing, and information architecture grounded in real user behavior and clear product goals.</p>
+        </article>
+        <article class="surface-card">
+          <span class="card-index">02</span>
+          <h3>UI Design &amp; Design Systems</h3>
+          <p>Accessible, scalable component libraries, typography, and high-craft interfaces ready for seamless developer handoff.</p>
+        </article>
+        <article class="surface-card">
+          <span class="card-index">03</span>
+          <h3>Interactive Prototyping &amp; Motion</h3>
+          <p>Clickable Figma prototypes, micro-interactions, and scroll-driven storytelling that bring product concepts to life.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact / Start a Project Section -->
+    <section class="container section-block contact-section" id="contact">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <p class="eyebrow-tag">
+            <span class="dot" aria-hidden="true"></span>
+            Start a Project
+          </p>
+          <h2 class="section-heading section-heading--lg">Let's design a product experience users love</h2>
+          <p class="contact-sub">Share a few details about your goals and timeline. Free consultation and 24h response guaranteed.</p>
+          <div class="satisfaction-badges">
+            <span class="mini-pill">Free Consultation</span>
+            <span class="mini-pill">24h Response</span>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label>
+              <span>Your Name</span>
+              <input type="text" name="name" placeholder="John Doe" required />
+            </label>
+            <label>
+              <span>Email Address</span>
+              <input type="email" name="email" placeholder="john@company.com" required />
+            </label>
+          </div>
+          <label>
+            <span>Project Brief</span>
+            <textarea name="brief" rows="3" placeholder="Tell me about your product, UX goals, and timeline..." required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="cta-pill">
+              <span>Send Inquiry</span>
+              <span class="cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="brand-logo">KUNAL PRAJAPATI</a>
+            <p class="footer-bio">
+              UI/UX Designer crafting intuitive digital products, design systems, and user-centered experiences.
+            </p>
+            <p class="eyebrow-tag footer-availability">
+              <span class="dot" aria-hidden="true"></span>
+              Available for freelance &amp; product collaborations
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Get in Touch</h4>
+            <ul>
+              <li><a href="#contact">Start a Project</a></li>
+              <li><a href="mailto:kunalp.2002@gmail.com">kunalp.2002@gmail.com</a></li>
+              <li><a href="#top">Back to Top ↑</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Kunal Prajapati. All rights reserved.</p>
+          <p>User Research • UI Systems • Prototyping</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal for Individual UI Screens -->
+  <div class="lightbox-modal" id="project-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog lightbox-dialog--screen">
+      <div class="lightbox-head">
+        <div>
+          <p class="eyebrow-tag"><span class="dot" aria-hidden="true"></span>PantryKart UI Screen</p>
+          <h3 id="lightbox-title">Home Catalog Screen</h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-nav-btn" id="lightbox-prev" aria-label="Previous screen">‹</button>
+          <button type="button" class="lightbox-nav-btn" id="lightbox-next" aria-label="Next screen">›</button>
+          <button type="button" class="lightbox-close" data-close-lightbox aria-label="Close preview">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body lightbox-body--screen">
+        <canvas id="lightbox-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="./public/vendor/pdf.min.js" defer></script>
+  <script src="./script.js" defer></script>
+</body>
+</html>
